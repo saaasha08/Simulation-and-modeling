@@ -1,0 +1,11 @@
+Time = 0	 XF = 549.22	 YF = 754.54	 XB = 532.46	 YB = 279.50	 Distance = 475.33
+Time = 1	 XF = 547.46	 YF = 704.57	 XB = 544.59	 YB = 309.43	 Distance = 395.15
+Time = 2	 XF = 547.09	 YF = 654.57	 XB = 492.54	 YB = 261.39	 Distance = 396.95
+Time = 3	 XF = 540.22	 YF = 605.04	 XB = 584.07	 YB = 348.33	 Distance = 260.43
+Time = 4	 XF = 548.64	 YF = 555.76	 XB = 669.13	 YB = 283.12	 Distance = 298.07
+Time = 5	 XF = 568.85	 YF = 510.03	 XB = 709.09	 YB = 346.88	 Distance = 215.14
+Time = 6	 XF = 601.45	 YF = 472.11	 XB = 654.35	 YB = 321.01	 Distance = 160.09
+Time = 7	 XF = 617.97	 YF = 424.92	 XB = 747.15	 YB = 268.32	 Distance = 203.01
+Time = 8	 XF = 649.79	 YF = 386.35	 XB = 798.34	 YB = 300.48	 Distance = 171.59
+Time = 9	 XF = 693.07	 YF = 361.33	 XB = 710.79	 YB = 383.58	 Distance = 28.44
+Bomber caught at 9 seconds
